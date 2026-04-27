@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about PlantGuard AI - an AI-powered plant disease detection system using deep learning.">
+    <title>About — PlantGuard AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/>
+                        <path d="M12 12V8"/>
+                        <path d="M12 8c-2-2-4 0-4 2"/>
+                        <path d="M12 8c2-2 4 0 4 2"/>
+                    </svg>
+                </div>
+                <span>PlantGuard <span class="logo-accent">AI</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Detect</a>
+                <a href="/about" class="nav-link active">About</a>
+                <a href="https://github.com" class="nav-link" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1 class="about-title">About <span class="gradient-text">PlantGuard AI</span></h1>
+            <p class="about-subtitle">Empowering farmers and gardeners with AI-powered plant health diagnostics</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                            <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3>The Model</h3>
+                    <p>Built on <strong>MobileNetV2</strong> architecture with transfer learning from ImageNet weights. The model uses Global Average Pooling, Dense layers with ReLU activation, and Dropout regularization for robust predictions.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Training</h3>
+                    <p>Trained on the <strong>PlantVillage dataset</strong> with 54,000+ images across 38 disease classes and 14 crop species. Achieved <strong>95.2% validation accuracy</strong> in just 5 epochs with early stopping.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3>Architecture</h3>
+                    <p>Input: 160×160×3 RGB images → MobileNetV2 (frozen) → GlobalAveragePooling2D → Dense(128, ReLU) → Dropout(0.4) → Dense(38, Softmax)</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                            <path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/>
+                        </svg>
+                    </div>
+                    <h3>Supported Crops</h3>
+                    <p>Apple, Blueberry, Cherry, Corn, Grape, Orange, Peach, Pepper, Potato, Raspberry, Soybean, Squash, Strawberry, and Tomato — covering the most common agricultural diseases.</p>
+                </div>
+            </div>
+
+            <!-- Tech Stack -->
+            <div class="tech-stack">
+                <h2 class="section-title">Tech Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <span class="tech-name">TensorFlow / Keras</span>
+                        <span class="tech-role">Deep Learning</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-name">MobileNetV2</span>
+                        <span class="tech-role">Base Model</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-name">Flask</span>
+                        <span class="tech-role">Backend API</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-name">PlantVillage</span>
+                        <span class="tech-role">Dataset</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-name">Python</span>
+                        <span class="tech-role">Language</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-name">NumPy</span>
+                        <span class="tech-role">Computation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon small">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/>
+                            <path d="M12 12V8"/>
+                            <path d="M12 8c-2-2-4 0-4 2"/>
+                            <path d="M12 8c2-2 4 0 4 2"/>
+                        </svg>
+                    </div>
+                    <span>PlantGuard AI</span>
+                </div>
+                <p class="footer-text">Built with TensorFlow & MobileNetV2 • Transfer Learning on PlantVillage Dataset</p>
+                <p class="footer-copyright">© 2026 PlantGuard AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
